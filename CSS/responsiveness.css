@@ -1,0 +1,39 @@
+@media screen and (min-width: 1088px) and (max-width: 1160px) {
+    .heading h1 {
+        font-size: 4.8em;
+        margin: -16vw -39vw
+    }
+
+}
+
+@media screen and (min-width: 0px) and (max-width: 1088px) {
+    .heading h1 {
+        font-size: 4.5em;
+        margin: -16vw -42vw
+    }
+
+    #loading-page {
+        width: 100vw;
+        height: 78vw;
+    }
+
+}
+
+@media screen and (min-width: 673px) and (max-width: 1088px) {
+    .responsive-page {
+        display: block;
+    }
+
+}
+
+@media screen and (min-width: 0px) and (max-width: 672px) {
+    .responsive-page{
+        display: block;
+        padding: 2vw 4vw;
+    }
+
+    .responsive-page h1 {
+        width: 70vw;
+    }
+
+}
